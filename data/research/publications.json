@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "Authors": "Jiaqi Gao, Zijian Zhang*, Yuqiang Sun, Ye Liu, Chengwei Liu, Han Liu, Yi Li, Yang Liu",
+      "Title": "Detecting Business Logic Vulnerabilities in Smart Contracts through Contrastive Auditing",
+      "JournalFullName": "Proceeding of 46th IEEE/ACM International Conference on Software Engineering",
+      "JournalShortName": "ICSE",
+      "Link": "",
+      "CCF": "CCF A, CORE A*",
+      "Type": "Conference",
+      "PublicationDetail": "Accepted",
+      "PDFFile": ""
+    },
+    {
+      "Authors": "Zhaoqi Wang, Zijian Zhang*, Kun Zheng, Zhen Li, Xin Li, Chunlei Li, Jiamou Liu",
+      "Title": "Defending against GEO Poisoning with Hierarchical and Explainable Byzantine-Robust Aggregation",
+      "JournalFullName": "Proceeding of 15th International Conference on Learning Representations",
+      "JournalShortName": "ICLR",
+      "Link": "",
+      "CCF": "CCF A, CORE A*",
+      "Type": "Conference",
+      "PublicationDetail": "Accepted",
+      "PDFFile": ""
+    },
+    {
+      "Authors": "Yifan Wang, Zijian Zhang*, Cong Wu, Yebo Feng, Ye Liu*, Shuyu Ji, Liehuang Zhu",
+      "Title": "FlowContrast: A Contrastive Learning Framework for Ethereum RPC Transactions Deanonymization via Traffic Flow",
+      "JournalFullName": "IEEE Transactions on Dependable and Secure Computing",
+      "JournalShortName": "TDSC",
+      "Link": "",
+      "CCF": "CCF A, CORE A",
+      "Type": "Journal",
+      "PublicationDetail": "Accepted",
+      "PDFFile": ""
+    },
+    {
       "Authors": "Zixiao Zhao, Jing Sun, Zhe Hou, Mengze Li, Qian Liu, Cheng-Hao Cai, Zijian Zhang, Xinw Wang, Gillian Dobbie, Jin Song Dong",
       "Title": "Validation-Gated ML Pipeline Synthesis with Expert-Grounded Self-Evolving Skills",
       "JournalFullName": "Proceeding of 46th IEEE/ACM International Conference on Software Engineering",
@@ -64,7 +97,7 @@
       "CCF": "CCF A, CORE A*",
       "Type": "Journal",
       "PublicationDetail": "2026, 19(5): 3661 - 3677",
-      "PDFFile": ""
+      "PDFFile": "When_Blockchain_Meets_Tor_Enabling_Automatically_Distributed_Blind_Choosing_of_Relay_Nodes_in_Anonymous_Communication.pdf"
     },
     {
       "Authors": "Yihan Wang, Zijian Zhang*, Zhizhen Qin*, Zhaoqi Wang, Zhen Li, Liehuang Zhu",
@@ -472,6 +505,17 @@
       "Type": "Journal",
       "PublicationDetail": "2020, 17(4): 703-715",
       "PDFFile": "ASAP_An_Anonymous_Smart-Parking_and_Payment_Scheme_in_Vehicular_Networks.pdf"
+    },
+    {
+      "Authors": "Yaohui Li, Xin Li, Qingyue Xia, Boya Zhang, Yingfang Zhang, Wei Pang, Zijian Zhang, Yonggang Zhang",
+      "Title": "Relative Bellman Constraints for Value Learning in Residual Reinforcement Learning",
+      "JournalFullName": "Proceeding of 15th International Conference on Learning Representations",
+      "JournalShortName": "ICLR",
+      "Link": "",
+      "CCF": "CCF A, CORE A*",
+      "Type": "Conference",
+      "PublicationDetail": "Accepted",
+      "PDFFile": ""
     },
     {
       "Authors": "Xingkai Kang, Jiang Xie, Tao Yin, Hongbo Xu, Peishuai Sun, Zijian Zhang, Liehuang Zhu, Shuhao Li*, Xiaochun Yun*",

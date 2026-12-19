@@ -209,6 +209,33 @@
           "destination": "",
           "logo": "",
           "logoAlt": ""
+        },
+        {          
+          "name": "Xiaolong Shi",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Jiaao Li",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Wenqian Lai",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
         }
       ]
     },
@@ -319,6 +346,78 @@
           "year": "2025",
           "meta": "",
           "supervisor": "",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Ruisen Ma",
+          "year": "2025",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Xuhui Wei",
+          "year": "2025",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Fuming Zhang",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Xiang Li",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Junkai Ning",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Xingyang Zheng",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Haoze Chen",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "co-supervisor",
+          "destination": "",
+          "logo": "",
+          "logoAlt": ""
+        },
+        {
+          "name": "Yu Peng",
+          "year": "2026",
+          "meta": "",
+          "supervisor": "co-supervisor",
           "destination": "",
           "logo": "",
           "logoAlt": ""

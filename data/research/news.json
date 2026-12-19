@@ -8,6 +8,24 @@
     {
       "year": "2026",
       "date": "Oct. 2026",
+      "text": "Congratulations to Jiaqi's paper \"Detecting Business Logic Vulnerabilities in Smart Contracts through Contrastive Auditing\" accepted by IEEE/ACM ICSE.",
+      "venue": "IEEE/ACM ICSE"
+    },
+     {
+      "year": "2026",
+      "date": "Dec. 2026",
+      "text": "Congratulations to Zhaoqi's paper \"Defending against GEO Poisoning with Hierarchical and Explainable Byzantine-Robust Aggregation\" accepted by ICLR.",
+      "venue": "IEEE TDSC"
+    },
+     {
+      "year": "2026",
+      "date": "Dec. 2026",
+      "text": "Congratulations to Yifan's paper \"FlowContrast: A Contrastive Learning Framework for Ethereum RPC Transactions Deanonymization via Traffic Flow\" accepted by IEEE TDSC.",
+      "venue": "IEEE TDSC"
+    },
+    {
+      "year": "2026",
+      "date": "Oct. 2026",
       "text": "Paper \"Validation-Gated ML Pipeline Synthesis with Expert-Grounded Self-Evolving Skills\" collaborated with University of Auckland accepted by IEEE/ACM ICSE.",
       "venue": "IEEE/ACM ICSE"
     },
